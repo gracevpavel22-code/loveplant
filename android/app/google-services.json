@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "949995090046",
+    "project_id": "loveplant-2575c",
+    "storage_bucket": "loveplant-2575c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949995090046:android:29b0f006b85ef4be4a282f",
+        "android_client_info": {
+          "package_name": "com.example.loveplant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOEX3Svsl1Xsny645bYC5ujnLMphGM26I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949995090046:android:d711cca0b6c5c80d4a282f",
+        "android_client_info": {
+          "package_name": "com.mycompany.loveplant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOEX3Svsl1Xsny645bYC5ujnLMphGM26I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
